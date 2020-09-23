@@ -1,0 +1,1 @@
+registerForm.jsp에서 사용자가 아이디, 패스워드 및 개인정보를 입력하면 get method를 이용하여 DoRegister servlet으로 request가 전달된다. url로 DoRegister.java 파일을 실행, doPost가 호출되어 사용자가 입력한 내용을 request로 setAttribute하여 registerSuccess.jsp에 값이 전달된다.
